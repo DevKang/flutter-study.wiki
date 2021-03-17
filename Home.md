@@ -19,3 +19,6 @@
 **간단한 질문은 슬랙에 쓰레드로**
 **복잡한 질문은 [Discourse](https://forum.idevkang.io)로 올려서 다른 분들이 도움받을 수 있도록 해주세요 :)
 
+## 커뮤니케이션 채널
+[Gather](https://gather.town/app/YSeaauQla97IJh2G/oomool-creative)
+[Discourse](https://forum.idevkang.io)
